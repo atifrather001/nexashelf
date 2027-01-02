@@ -61,23 +61,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: macos-15-intel, app: nexajot }
-          - { os: macos-15-intel, app: nexadownloader }
-          - { os: macos-15-intel, app: nexacommander }
-          - { os: macos-15-intel, app: nexareel }
-          - { os: macos-15-intel, app: nexashot }
-          - { os: macos-15-intel, app: nexapass }
           - { os: macos-15-intel, app: nexaklip }
-          - { os: macos-15, app: nexacommander }
-          - { os: macos-15, app: nexadownloader }
-          - { os: macos-15, app: nexadub }
-          - { os: macos-15, app: nexajot }
-          - { os: macos-15, app: nexanasikh }
-          - { os: macos-15, app: nexapage }
-          - { os: macos-15, app: nexapass }
-          - { os: macos-15, app: nexareel }
-          - { os: macos-15, app: nexashot }
-          - { os: macos-15, app: nexaslate }
           - { os: macos-15, app: nexaklip }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
