@@ -20,7 +20,7 @@ const shot = async (name) => writeFileSync(`${name}.jpg`, await page.screenshot(
 process.on('uncaughtException', async (e) => { console.log(e); await shot('end').catch(() => {}); process.exit(1); });
 
 await page.locator('[data-do=get][data-id=nexapage]').waitFor();
-ok('lists 12 apps', (await page.locator('.grid').first().locator('.app').count()) === 12);
+ok('lists 13 apps', (await page.locator('.grid').first().locator('.app').count()) === 13);
 ok('Mac-only apps are marked', /Mac only for now/.test(await card('nexaslate').textContent()));
 
 // Every app's logo, in both views.
@@ -33,7 +33,7 @@ for (const view of ['grid', 'table']) {
     return { file: i.src.split('/').pop(), right: i.naturalWidth > 0 && box.width > 20 && box.height > 20 };
   })));
   console.log(logos.map((l) => l.file).join(' '));
-  ok(`12 different logos show in the ${view}`, new Set(logos.filter((l) => l.right).map((l) => l.file)).size === 12);
+  ok(`13 different logos show in the ${view}`, new Set(logos.filter((l) => l.right).map((l) => l.file)).size === 13);
   await shot(view);
 }
 await page.click('#vw');

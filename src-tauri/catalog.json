@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "apps": [
     { "id": "nexacommander", "name": "NexaCommander", "repo": "NexaCommander", "desc": "Compare and sync folders in a two-panel file manager", "logo": "3af039e18e1dba01",
       "mac": { "bundle": "com.nexasecure.nexacommander", "arm": "NexaCommander-*-mac-arm64.dmg", "intel": "NexaCommander-*-mac-x64.dmg" },
@@ -12,6 +12,8 @@
     { "id": "nexajot", "name": "NexaJot", "repo": "NexaJot", "desc": "Notes with notebooks, tags and Evernote import", "logo": "60a04bb72efb7eb9",
       "mac": { "bundle": "com.nexasecureai.jotly", "arm": "NexaJot*_universal.dmg", "intel": "NexaJot*_universal.dmg" },
       "win": { "name": "NexaJot by NexaSecureAI", "file": "NexaJot*_x64-setup.exe" } },
+    { "id": "nexaklip", "name": "NexaKlip", "repo": "NexaKlip", "desc": "Clipboard history, to paste anything you copied", "logo": "e925a2642ceeb859",
+      "mac": { "bundle": "com.nexasecureai.nexaklip", "arm": "NexaKlip-*-macOS-universal.dmg", "intel": "NexaKlip-*-macOS-universal.dmg" } },
     { "id": "nexaleap", "name": "NexaLeap Box", "repo": "nexaleap-box", "desc": "Remote desktop to your Macs and PCs", "logo": "a0486ead5aa03415",
       "win": { "name": "NexaLeap Box", "file": "NexaLeap-Box-*-x64.exe", "everyone": true } },
     { "id": "nexanasikh", "name": "Nexanasikh", "repo": "nexanasikh", "desc": "Markdown editor for Urdu and Arabic", "logo": "9c30901129d7e030",

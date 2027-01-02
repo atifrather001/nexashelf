@@ -4,7 +4,7 @@ One window for all the Nexa apps on Mac and Windows. It shows which ones you hav
 
 ## What works
 
-- The list of 12 desktop apps and 3 browser games, with search, tabs, and a grid or table view.
+- The list of 13 desktop apps and 3 browser games, with search, tabs, and a grid or table view.
 - It finds the apps already installed on this computer and their versions. This only reads.
 - **Check for Updates** asks GitHub for each app's published releases. It also looks by itself each time it opens and every 6 hours after that, unless you change that in Settings. Before it updates an app, it always looks again.
 - New apps show up by themselves. NexaShelf reads its app list from this repository when it checks for updates, and keeps a copy for when there's no internet.
