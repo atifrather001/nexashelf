@@ -28,13 +28,13 @@ const logo = (page, id) => page.locator(`.app:has(#act-${id}) > img`).evaluate(a
 
 let page = await open(offline);
 let shown = await names(page);
-ok('it has never heard of NexaPage or Solitaire', shown.length === 13 && !shown.includes('NexaPage') && !shown.includes('Solitaire'));
+ok('it has never heard of NexaPage or Solitaire', shown.length === 14 && !shown.includes('NexaPage') && !shown.includes('Solitaire'));
 await close();
 
 page = await open();
 shown = await names(page);
 console.log(shown.join(', '));
-ok('both show up from the list online', shown.length === 15 && shown.includes('NexaPage') && shown.includes('Solitaire'));
+ok('both show up from the list online', shown.length === 16 && shown.includes('NexaPage') && shown.includes('Solitaire'));
 for (const id of ['nexapage', 'solitaire']) {
   const { from, wide } = await logo(page, id);
   ok(`${id} has its logo`, from === 'data:image/webp;' && wide > 50);
@@ -46,6 +46,6 @@ writeFileSync('newapp.jpg', await page.screenshot({ type: 'jpeg', quality: 60 })
 await close();
 
 page = await open(offline);
-ok('without internet they are still there', (await names(page)).length === 15 && (await logo(page, 'nexapage')).from === 'data:image/webp;');
+ok('without internet they are still there', (await names(page)).length === 16 && (await logo(page, 'nexapage')).from === 'data:image/webp;');
 await close();
 process.exit(bad ? 1 : 0);
